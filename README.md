@@ -102,7 +102,7 @@ python analysis/build_context.py                  # hash-check and rebuild conte
 
 - Install the pinned numerical dependencies with `python -m pip install -r requirements.txt`.
 - Browser verification additionally needs `python -m pip install -r requirements-browser.txt` and `python -m playwright install chromium`; run `python analysis/check_explorer.py --out evidence/browser`.
-- CI runs numerical and browser checks; Pages deploys the successful checked revision.
+- `python gate.py` runs numerical and browser checks.
 
 Data:
 
